@@ -14,6 +14,12 @@
   <img src="https://img.shields.io/badge/Licença-MIT-slate?style=for-the-badge" alt="Licença MIT" />
 </p>
 
+<p align="center">
+  <a href="https://eduardomelo-dev.github.io/logdev-Ultimate/"><strong>▶ Abrir a versão web</strong></a> · <a href="https://github.com/eduardomelo-dev/logdev-Ultimate/releases/latest">Baixar para Windows e Linux</a>
+</p>
+
+![Bancada do logdev-Ultimate no tema escuro com um somador completo simulando 1 + 1](docs/imagens/bancada-escuro.png)
+
 ---
 
 ## 📖 Visão Geral
